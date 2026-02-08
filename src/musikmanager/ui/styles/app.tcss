@@ -1,0 +1,200 @@
+/* musikmanager main stylesheet */
+
+Screen {
+    layout: vertical;
+}
+
+#main-container {
+    layout: horizontal;
+    height: 1fr;
+}
+
+#left-panel {
+    width: 30;
+    min-width: 20;
+    max-width: 50;
+    layout: vertical;
+    border-right: solid $accent;
+}
+
+#file-browser {
+    height: 2fr;
+}
+
+#smart-tags-panel {
+    height: auto;
+    max-height: 12;
+    border-top: solid $accent;
+    padding: 0 1;
+}
+
+#smart-tags-panel .label {
+    text-style: bold;
+    color: $text-muted;
+}
+
+#playlist-sidebar {
+    height: 1fr;
+    border-top: solid $accent;
+}
+
+#right-panel {
+    width: 1fr;
+    layout: vertical;
+}
+
+#search-bar {
+    dock: top;
+    height: 3;
+    padding: 0 1;
+}
+
+#search-input {
+    width: 100%;
+}
+
+#track-table {
+    height: 1fr;
+}
+
+#metadata-panel {
+    height: auto;
+    max-height: 5;
+    border-top: solid $accent;
+    padding: 0 1;
+}
+
+#tag-editor {
+    height: auto;
+    max-height: 10;
+    border-top: solid $accent;
+    padding: 1;
+    background: $surface;
+}
+
+#tag-editor .tag-label {
+    width: 12;
+    text-align: right;
+    padding-right: 1;
+}
+
+#tag-editor Input {
+    width: 1fr;
+}
+
+#tag-editor-row {
+    layout: horizontal;
+    height: 3;
+}
+
+#activity-log {
+    height: 1fr;
+    border-top: solid $warning;
+    padding: 0 1;
+    display: none;
+}
+
+#activity-log.visible {
+    display: block;
+}
+
+#now-playing-bar {
+    dock: bottom;
+    height: 3;
+    background: $boost;
+    padding: 0 1;
+    layout: vertical;
+}
+
+#now-playing-info {
+    layout: horizontal;
+    height: 1;
+}
+
+#now-playing-track {
+    width: 1fr;
+    text-style: bold;
+}
+
+#now-playing-time {
+    width: auto;
+}
+
+#now-playing-controls {
+    layout: horizontal;
+    height: 1;
+}
+
+#progress-bar {
+    width: 1fr;
+    height: 1;
+    padding: 0;
+}
+
+#progress-bar > .bar--bar {
+    color: $success;
+    background: $surface;
+}
+
+#progress-bar > .bar--complete {
+    color: $success;
+}
+
+#volume-display {
+    width: 12;
+    text-align: right;
+}
+
+#rating-display {
+    width: 10;
+    text-align: center;
+}
+
+/* Track table styling */
+DataTable > .datatable--cursor {
+    background: $accent;
+    color: $text;
+}
+
+/* Footer keybinding styling */
+Footer {
+    background: $panel;
+}
+
+Header {
+    background: $accent;
+}
+
+/* Organize/Rename screen modals */
+.modal-screen {
+    align: center middle;
+}
+
+.modal-dialog {
+    width: 80%;
+    max-width: 100;
+    height: auto;
+    max-height: 80%;
+    border: thick $accent;
+    background: $surface;
+    padding: 1 2;
+}
+
+.modal-dialog Input {
+    margin-bottom: 1;
+}
+
+.modal-dialog DataTable {
+    height: 1fr;
+    margin-bottom: 1;
+}
+
+.modal-buttons {
+    layout: horizontal;
+    height: 3;
+    align: right middle;
+}
+
+.modal-buttons Button {
+    margin-left: 1;
+}

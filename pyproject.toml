@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "musikmanager"
+version = "0.1.0"
+description = "A terminal-based music file manager with playback, tagging, and organization tools"
+requires-python = ">=3.10"
+authors = [
+    { name = "Bennett Miller" },
+]
+keywords = ["music", "tui", "terminal", "id3", "mp3", "playlist"]
+dependencies = [
+    "textual>=1.0.0",
+    "click>=8.1",
+    "mutagen>=1.47",
+    "pygame-ce>=2.5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21",
+    "textual-dev>=1.0",
+    "ruff>=0.4",
+]
+
+[project.scripts]
+musik = "musikmanager.cli:main"
+musikmanager = "musikmanager.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/musikmanager"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
